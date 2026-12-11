@@ -37,6 +37,14 @@ const PATCHES = [
         find: "import { APIKEY_FUN_DISPLAY_NAME, hasApiKeyFunConfig } from '@/features/providers/sponsor';\n",
       },
       {
+        name: 'remove APIKEY_FUN_DISPLAY_NAME import',
+        find: "import { APIKEY_FUN_DISPLAY_NAME } from '@/features/providers/sponsor';\n",
+      },
+      {
+        name: 'remove hasApiKeyFunConfig import',
+        find: "import { hasApiKeyFunConfig } from '@/features/providers/sponsorBundle';\n",
+      },
+      {
         name: 'remove sidebarIcons.quickStart entry',
         find: '  quickStart: <IconSidebarQuickStart size={18} />,\n',
       },
